@@ -1,14 +1,5 @@
 # Python Coding Questions and Answers
 
-This file will store coding-related Python questions.
-
-Format:
-- I ask one coding question.
-- You answer.
-- I check whether your answer is right or not.
-- I add only my final answer.
-- I include code examples where needed.
-
 ## Question 1: How do you write a Python program to print `"Hello, World!"`?
 To print text in Python, we use the `print()` function. The text must be written inside quotation marks because it is a string. When the program runs, Python displays that string on the screen.
 
